@@ -54,7 +54,7 @@
     "oxlint-tsgolint": "7.0.2001",
     "tailwindcss": "4.2.1",
     "typescript": "5.9.3",
-    "vite": "8.3.4"
+    "vite": "8.4.4"
   },
   "type": "module",
   "description": "Enterprise AI adoption: business use cases, delivery playbooks and FDE engineering education.",
